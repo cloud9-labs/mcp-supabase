@@ -1,0 +1,36 @@
+name: mcp-supabase
+version: 0.1.0
+description: MCP server for Supabase database and storage operations
+author: Cloud9 Labs
+license: MIT
+repository: https://github.com/cloud9-labs/mcp-supabase
+
+runtime: node
+entry_point: dist/index.js
+
+config:
+  supabaseUrl:
+    type: string
+    required: true
+    description: Supabase project URL (e.g., https://xxx.supabase.co)
+    env: SUPABASE_URL
+  
+  supabaseServiceKey:
+    type: string
+    required: true
+    description: Supabase service role key (anon key will not work for admin operations)
+    env: SUPABASE_SERVICE_KEY
+    secret: true
+
+capabilities:
+  - database_query
+  - database_mutation
+  - file_storage
+  - schema_introspection
+
+tags:
+  - database
+  - supabase
+  - postgres
+  - storage
+  - rest-api

@@ -1,0 +1,24 @@
+{
+  "name": "@cloud9-labs/mcp-supabase",
+  "version": "0.1.0",
+  "description": "MCP server for Supabase API integration",
+  "type": "module",
+  "bin": {
+    "mcp-supabase": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "supabase", "database", "storage"],
+  "author": "Cloud9 Labs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2"
+  }
+}
